@@ -25,9 +25,14 @@ Needs **Android 8.0 or newer**. Checksums are in `SHA256SUMS.txt` on the [releas
 1. Open this page on your phone and tap the file for your phone.
 2. Open the downloaded file. If Android asks, allow your browser to **install unknown apps**.
 3. Noryomi is not on Google Play, so Play Protect may warn you. Choose **Install anyway** if you trust this download.
-4. Open the app and follow the welcome steps: theme, a folder for your library, permissions and sources.
+4. Open the app and follow the welcome steps: theme, a folder for your library and permissions.
 
 To update, install the new file over the old one. Your library stays.
+
+## Add a source
+
+Noryomi comes with **no sources**. Add an extension store you trust in **Browse → Extensions → ⋮ → Extension stores**,
+then install the extensions you want. You can also read files already on your phone with the **Local source**.
 
 ## Turn on translation
 
@@ -104,9 +109,14 @@ Copyright © 2015 Javier Tomás · © 2024 Mihon Open Source Project · © 2026 
 1. افتح هذه الصفحة من هاتفك واضغط على الملف المناسب.
 2. افتح الملف بعد تنزيله، وإن طلب أندرويد فاسمح للمتصفح **بتثبيت التطبيقات غير المعروفة**.
 3. التطبيق ليس على Google Play، فقد يظهر تحذير من Play Protect. اختر **التثبيت على أي حال** إن كنت تثق بهذا التنزيل.
-4. افتح التطبيق واتبع خطوات الترحيب: المظهر، ومجلد المكتبة، والأذونات، والمصادر.
+4. افتح التطبيق واتبع خطوات الترحيب: المظهر، ومجلد المكتبة، والأذونات.
 
 للتحديث: ثبّت الملف الجديد فوق القديم، ومكتبتك تبقى.
+
+### إضافة مصدر
+
+التطبيق يأتي **بلا أي مصدر**. أضف مستودع إضافات تثق به من **تصفح ← الإضافات ← ⋮ ← Extension stores**، ثم ثبّت الإضافات التي تريدها.
+وتستطيع أيضاً قراءة ملفات موجودة على هاتفك من **المصدر المحلي**.
 
 ### تشغيل الترجمة
 
