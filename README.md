@@ -3,13 +3,19 @@
 **Noryomi is a free Android manga reader with a built-in translator.** It translates Japanese manga, Korean manhwa,
 Chinese manhua and English comics into **Arabic or English** while you read.
 
-Free. No ads, no account. [Website](https://nory-xdev.github.io/Noryomi-app/) · [Download APK](#download) · [العربية بالأسفل ⬇](#العربية)
+Free. No ads, no account. [Website](https://nory-xdev.github.io/Noryomi-app/) · [Download](#download) · [العربية بالأسفل ⬇](#العربية)
 
 ☕ [Support the developer on Ko-fi](https://ko-fi.com/noryxdev) (optional, everything works without it)
 
-![A Japanese page, then the same page translated to English and to Arabic](screenshots/translation.png)
+| Before | After |
+| :---: | :---: |
+| <img src="screenshots/before.jpg" width="360" alt="A manhwa page in English"> | <img src="screenshots/after.jpg" width="360" alt="The same page translated to Arabic by Noryomi"> |
 
-*A test page drawn for this demo: the Japanese original, then translated to English and to Arabic by the app.*
+*The same page before and after. Here the original text is left faintly visible; by default it is hidden completely.*
+
+**Contents:** [Download](#download) · [Install](#install) · [How translation works](#how-translation-works) ·
+[Engines](#choose-an-engine) · [Missing chapters](#find-missing-chapters) · [Downloads and library](#downloads-and-library) · [Common problems](#common-problems) ·
+[Questions](#questions)
 
 ## Download
 
@@ -33,44 +39,111 @@ To update, install the new file over the old one. Your library stays.
 ## Add a source
 
 Noryomi comes with **no sources**. Add an extension store you trust in **Browse → Extensions → ⋮ → Extension stores**,
-then install the extensions you want. You can also read files already on your phone with the **Local source**.
+then install the extensions you want. Then open **Browse → Sources**, search for a series and add it to your library.
+You can also read files already on your phone with the **Local source**.
 
-## Turn on translation
+## How translation works
 
-Translation is **off** after installing.
+The app reads the text in the bubbles from the page picture, translates it, and writes the translation over the same
+bubble. A translated page is saved, so it is not translated again.
 
 1. Go to **Settings → Reader → Automatic translation settings** and turn on **Enable translation**. Choose the language
    and the engine there too.
-2. Open a chapter: the translation is drawn over the bubbles as you read.
-3. To translate a whole chapter in advance, download it first, then tap the translate icon next to it.
+2. Open a chapter. Tap the middle of the screen to show the buttons; the **translation button (文A)** shows or hides the
+   translation.
+3. A small badge says what is happening: reading the text, translating, or waiting for the internet or a limit.
 
-It reads **Korean, Japanese, Chinese and English** pages and translates them to **English or Arabic**.
+### Choose an engine
 
-Engines: ML Kit (on the phone, works offline after its models are downloaded), Google, AI services with your own key
-(Google Gemini, OpenRouter, Groq, Mistral, Cloudflare), a model on your own computer (LM Studio or Ollama), or copy and
-paste. The **User guide** inside the app explains each one.
+| Engine | What you need | What you get |
+| --- | --- | --- |
+| **ML Kit** (on the phone) | Nothing; works offline after its models are downloaded | Fast, but literal and weak |
+| **Google** | Internet, no setup | Good, but it does not follow the story or recognise names |
+| **AI** | A free key from Gemini, OpenRouter, Groq, Mistral or Cloudflare | The best: follows who is speaking and remembers names |
+| **Your computer** | LM Studio or Ollama on the same Wi-Fi | No daily limit; needs a good graphics card (8 GB or more) |
+| **Manual** | The ChatGPT or Gemini app | AI quality with no key, by copy and paste |
 
-Machine translation makes mistakes, especially with small, stylised or hand-drawn lettering.
+Free keys have daily limits set by those companies. Add several keys and the app moves between them by itself.
 
-## Also
+### Get a free Gemini key
 
-* Move downloaded chapters to your computer and read them over Wi-Fi. The app explains how to set up the computer.
-* Faster downloads, a download check, and a trash for what you delete there.
-* Library with categories, tracking, backups and scheduled updates.
+1. Open [Google AI Studio](https://aistudio.google.com/apikey) and sign in with a Google account.
+2. Tap **Create API key**, then copy it.
+3. In the app: **AI keys → Add key → Google Gemini**, paste and save. The app checks it at once.
+
+Do not share your key or show it in a picture.
+
+### Translate with your computer
+
+1. Install LM Studio and download a translation model.
+2. In its **Developer** tab, start the server and turn on **Serve on Local Network**.
+3. In the app: **AI keys → Add key → My computer**, and enter the address, for example `192.168.1.20:1234`.
+
+### Manual translation
+
+1. Set the engine to **Manual** and open a chapter. A card appears with a batch of bubbles.
+2. Tap **Share**, send the message as it is to ChatGPT or Gemini, and copy the whole reply.
+3. Back in the app, tap **Paste reply**, then **Apply**.
+
+### Translate before you read
+
+* **Translate automatically after download:** downloaded chapters are translated in the background.
+* On a series page: **⋮ → Translate downloaded chapters**, or long-press chapters and tap the translate button.
+* The circle next to a chapter shows its state, and the **Translation queue** shows what is waiting and why.
+
+### Character names and genders
+
+* AI engines note the names they meet and whether each character is a man or a woman, so later chapters stay
+  consistent. **Translation memory** keeps them for each series: correct a name or a gender once.
+* **Learn from a translated copy** teaches the app a series' names from a copy that is already translated.
+* **Automatic correction** (optional) fixes earlier unread pages when a name or gender is learned late.
+* You can turn character names off, or treat unknown characters as men.
+
+### Second text reader
+
+For English pages you can download a second reader inside the app. It reads doubtful bubbles again and keeps the better
+reading.
+
+### Fixes
+
+* In the reader: retranslate a page or a chapter, switch the engine, or set the text language if the app guessed wrong.
+* The description of a series can be translated from its page.
+* Chapters the phone translated because the internet dropped or the keys ran out are translated again later by your
+  engine.
+
+### How it looks
+
+Choose the translation font, its size, and how much of the original text stays visible behind it.
+
+## Find missing chapters
+
+A series with gaps? On its page: **⋮ → Find missing chapters**.
+
+1. The app searches your installed Arabic sources and checks that each chapter really opens.
+2. If you agree, it searches English sources too.
+3. You tick the entries that are the same work and see the list before anything is added.
+
+Added chapters are marked with **⇄** and their source. English ones have a translate button. When your own source later
+publishes the chapter, it takes its place.
+
+## Downloads and library
+
+* **Several chapters at once** from the same source (2 or 3 is usually safe; a high number can get you blocked).
+* **Download check** finds missing, duplicate and broken downloads, and what you delete there goes to a **trash** first.
+* **Chapters on your computer:** move downloaded chapters to it to free space, and read them over Wi-Fi. The next
+  chapters are copied to the phone while you read. The app explains how to set up the computer.
+* Library with categories, tracking, backups and scheduled updates. Backups also keep saved translations and names
+  (they do not yet keep chapters added from other sources).
 * The interface is in English, or in Arabic if your phone or the app is set to Arabic.
 
-| | |
-| --- | --- |
-| ![More screen](screenshots/more.png) | ![Translation settings](screenshots/translation-settings.png) |
+## Common problems
 
-## Good to know
+* **Waiting for a limit:** your keys reached their daily limit. Add a key, turn on ML Kit as a fallback, or wait.
+* **Key rejected:** it was copied incompletely or deleted on the company's site. Add it again.
+* **No translation on a page:** it may have no text, or the text language is wrong. Set it from the reader menu.
+* **The computer does not answer:** is the server running, and is the phone on the same Wi-Fi?
 
-* The app has no ads, no account and no analytics of its own. Google's ML Kit, used to read the pages, may send Google
-  usage and performance data.
-* When you use an online engine, the text of the page (and, for some AI engines, the page picture) is sent to that
-  service under its own terms.
-* The app hosts no content and is not affiliated with any content provider. Sources are installed separately, as
-  extensions. Please respect the authors and the laws of your country.
+Every translation setting has a **(?)** button, and the app has a full **Translation guide**.
 
 ## Questions
 
@@ -85,6 +158,16 @@ on your phone.
 **Is there an iPhone version or a Google Play page?** No. Noryomi is an Android APK, for Android 8.0 or newer.
 
 **Does it include manga?** No. It comes with no sources and hosts no content.
+
+## Good to know
+
+* Machine translation makes mistakes, especially with small, stylised or hand-drawn lettering.
+* The app has no ads, no account and no analytics of its own. Google's ML Kit, used to read the pages, may send Google
+  usage and performance data.
+* When you use an online engine, the text of the page (and, for some AI engines, the page picture) is sent to that
+  service under its own terms.
+* The app hosts no content and is not affiliated with any content provider. Sources are installed separately, as
+  extensions. Please respect the authors and the laws of your country.
 
 ## Problems
 
@@ -110,7 +193,13 @@ Copyright © 2015 Javier Tomás · © 2024 Mihon Open Source Project · © 2026 
 **تطبيق أندرويد لقراءة المانجا (المانغا) والمانهوا والويبتون، يترجمها إلى العربية أثناء القراءة** — من اليابانية والكورية
 والصينية والإنجليزية.
 
-مجاني، بلا إعلانات ولا حساب.
+مجاني، بلا إعلانات ولا حساب. [الموقع](https://nory-xdev.github.io/Noryomi-app/ar/)
+
+| قبل | بعد |
+| :---: | :---: |
+| <img src="screenshots/before.jpg" width="360" alt="صفحة مانهوا بالإنجليزية"> | <img src="screenshots/after.jpg" width="360" alt="الصفحة نفسها مترجمة إلى العربية بتطبيق Noryomi"> |
+
+*الصفحة نفسها قبل الترجمة وبعدها. هنا تُرك النص الأصلي ظاهراً بخفّة، والإعداد الافتراضي يخفيه تماماً.*
 
 ### التنزيل
 
@@ -133,24 +222,107 @@ Copyright © 2015 Javier Tomás · © 2024 Mihon Open Source Project · © 2026 
 
 ### إضافة مصدر
 
-التطبيق يأتي **بلا أي مصدر**. أضف مستودع إضافات تثق به من **تصفح ← الإضافات ← ⋮ ← Extension stores**، ثم ثبّت الإضافات التي تريدها.
-وتستطيع أيضاً قراءة ملفات موجودة على هاتفك من **المصدر المحلي**.
+التطبيق يأتي **بلا أي مصدر**. أضف مستودع إضافات تثق به من **تصفح ← الإضافات ← ⋮ ← Extension stores**، ثم ثبّت الإضافات
+التي تريدها. بعدها افتح **تصفح ← المصادر**، وابحث عن العمل وأضفه إلى المكتبة. وتستطيع أيضاً قراءة ملفات على هاتفك من
+**المصدر المحلي**.
 
-### تشغيل الترجمة
+### كيف تعمل الترجمة
 
-الترجمة **مُطفأة** بعد التثبيت.
+يقرأ التطبيق نص الفقاعات من صورة الصفحة، ثم يترجمه، ثم يكتب الترجمة فوق الفقاعة نفسها. الصفحة المترجمة تُحفظ فلا تُترجم
+مرة ثانية.
 
-1. ادخل إلى **الإعدادات ← القارئ ← إعدادات الترجمة التلقائية** وشغّل **تفعيل الترجمة**. واختر اللغة والمحرّك من المكان نفسه.
-2. افتح أي فصل: تظهر الترجمة فوق الفقاعات أثناء القراءة.
-3. لترجمة فصل كامل مسبقاً: نزّله أولاً، ثم اضغط على أيقونة الترجمة بجانبه.
+1. ادخل إلى **الإعدادات ← القارئ ← إعدادات الترجمة التلقائية** وشغّل **تفعيل الترجمة**، واختر اللغة والمحرّك.
+2. افتح أي فصل واضغط وسط الشاشة لتظهر الأزرار. **زر الترجمة (文A)** يُظهرها أو يُخفيها.
+3. شارة صغيرة تقول ما يحدث: يقرأ النص، أو يترجم، أو ينتظر الإنترنت أو الحصة.
 
-يقرأ الصفحات **الكورية واليابانية والصينية والإنجليزية** ويترجمها إلى **العربية أو الإنجليزية**.
+### أي محرّك أختار؟
 
-المحرّكات: ML Kit (على الهاتف، يعمل بلا إنترنت بعد تنزيل نماذجه)، وGoogle، وخدمات الذكاء بمفتاحك (Gemini وOpenRouter
-وGroq وMistral وCloudflare)، ونموذج على حاسوبك (LM Studio أو Ollama)، أو النسخ واللصق. و**دليل الاستخدام** داخل التطبيق
-يشرح كل واحد.
+| المحرّك | ما تحتاجه | ما تحصل عليه |
+| --- | --- | --- |
+| **ML Kit** (على الهاتف) | لا شيء، ويعمل بلا إنترنت بعد تنزيل نماذجه | سريع لكنه حرفي وضعيف |
+| **Google** | إنترنت فقط | جيد، لكنه لا يفهم القصة ولا يميّز الأسماء |
+| **الذكاء الاصطناعي** | مفتاح مجاني من Gemini أو OpenRouter أو Groq أو Mistral أو Cloudflare | الأفضل: يفهم من يتكلم ويحفظ الأسماء |
+| **حاسوبك** | LM Studio أو Ollama على نفس الواي فاي | بلا حد يومي، ويحتاج بطاقة رسوميات جيدة (8 GB أو أكثر) |
+| **يدوي** | تطبيق ChatGPT أو Gemini | جودة الذكاء بلا مفتاح، بالنسخ واللصق |
 
-الترجمة الآلية تخطئ، خصوصاً مع الخط الصغير أو المزخرف أو المرسوم باليد.
+المفاتيح المجانية لها حدّ يومي تضعه تلك الشركات. أضف عدة مفاتيح فينتقل التطبيق بينها وحده.
+
+### كيف تحصل على مفتاح Gemini مجاني
+
+1. افتح [Google AI Studio](https://aistudio.google.com/apikey) وسجّل الدخول بحساب Google.
+2. اضغط **Create API key** ثم انسخ المفتاح.
+3. في التطبيق: **مفاتيح الذكاء الاصطناعي ← إضافة مفتاح ← Google Gemini**، الصق واحفظ. يفحصه التطبيق فوراً.
+
+لا تشارك مفتاحك ولا تنشره في صورة.
+
+### الترجمة بحاسوبك
+
+1. ثبّت LM Studio ونزّل فيه نموذج ترجمة.
+2. من تبويب **Developer** شغّل الخادم وفعّل **Serve on Local Network**.
+3. في التطبيق: **مفاتيح الذكاء الاصطناعي ← إضافة مفتاح ← حاسوبي**، واكتب العنوان، مثلاً `192.168.1.20:1234`.
+
+### الترجمة اليدوية
+
+1. اختر محرّك **يدوي** وافتح فصلاً، فتظهر بطاقة فيها دفعة من الفقاعات.
+2. اضغط **مشاركة** وأرسل الرسالة كما هي إلى ChatGPT أو Gemini، ثم انسخ الرد كاملاً.
+3. ارجع إلى التطبيق واضغط **لصق الرد** ثم **تطبيق**.
+
+### ترجمة الفصول قبل قراءتها
+
+* **ترجمة تلقائية بعد التنزيل:** الفصول المنزَّلة تُترجم في الخلفية.
+* من صفحة العمل: **⋮ ← ترجمة الفصول المنزّلة**، أو اضغط مطولاً على فصول ثم زر الترجمة.
+* الدائرة بجانب الفصل تبيّن حالته، و**قائمة الترجمة** تعرض ما ينتظر ولماذا.
+
+### أسماء الشخصيات وجنسها
+
+* محرّكات الذكاء تسجّل الأسماء وهل الشخصية ذكر أم أنثى، فتبقى الفصول التالية متسقة. **ذاكرة الترجمة** تحفظها لكل عمل:
+  صحّح الاسم أو الجنس مرة واحدة.
+* **تعلّم من نسخة مترجمة** يعلّم التطبيق أسماء العمل من نسخة مترجمة مسبقاً.
+* **التصحيح التلقائي** (اختياري) يصحّح الصفحات السابقة غير المقروءة حين يُعرف اسم أو جنس متأخراً.
+* يمكنك إطفاء استعمال الأسماء، أو اعتبار المجهول ذكراً.
+
+### القارئ الثاني للنص
+
+لصفحات الإنجليزية يمكنك تنزيل قارئ ثانٍ من داخل التطبيق، يعيد قراءة الفقاعات المشكوك فيها ويأخذ القراءة الأفضل.
+
+### التصحيح
+
+* من القارئ: أعد ترجمة صفحة أو فصل، أو بدّل المحرّك، أو حدّد لغة النص إن أخطأ التطبيق.
+* وصف العمل (القصة) يمكن ترجمته من صفحته.
+* ما ترجمه الهاتف لانقطاع الإنترنت أو نفاد المفاتيح يُعاد لاحقاً بمحرّكك.
+
+### شكل الترجمة
+
+اختر خط الترجمة وحجمه، ومقدار ظهور النص الأصلي خلفها.
+
+### البحث عن الفصول الناقصة
+
+العمل فيه فصول مفقودة؟ من صفحته: **⋮ ← ابحث عن الفصول الناقصة**.
+
+1. يبحث التطبيق في مصادرك العربية المثبّتة ويتأكد أن كل فصل يُفتح فعلاً.
+2. وإن وافقت يبحث في المصادر الإنجليزية أيضاً.
+3. تؤشّر على ما هو العمل نفسه، وترى القائمة قبل إضافة أي شيء.
+
+الفصول المضافة عليها علامة **⇄** واسم مصدرها، وعلى الإنجليزية زر الترجمة. وحين ينشر مصدرك الأصلي الفصل يأخذ مكانها.
+
+### التنزيل والمكتبة
+
+* **عدة فصول معاً** من المصدر نفسه (2 أو 3 آمن غالباً، والرقم الكبير قد يجعل الموقع يحظرك).
+* **فحص التنزيلات** يجد الناقص والمكرر والتالف، وما تحذفه منه يذهب إلى **سلة المحذوفات** أولاً.
+* **فصول على الحاسوب:** انقل الفصول المنزَّلة إليه لتوفير المساحة واقرأها عبر الواي فاي. وتُنسخ الفصول التالية إلى الهاتف
+  أثناء القراءة. التطبيق يشرح كيف تجهّز الحاسوب.
+* مكتبة بفئات وتتبّع ونسخ احتياطي وتحديثات مجدولة. النسخة الاحتياطية تحفظ الترجمات والأسماء أيضاً (ولا تحفظ بعدُ
+  الفصول المضافة من مصادر أخرى).
+* الواجهة بالعربية أو الإنجليزية.
+
+### مشاكل شائعة
+
+* **بانتظار الحد:** مفاتيحك وصلت حدها اليومي. أضف مفتاحاً، أو فعّل ML Kit بديلاً، أو انتظر.
+* **المفتاح مرفوض:** نُسخ ناقصاً أو حُذف من موقع الشركة. أضفه من جديد.
+* **لا تظهر ترجمة لصفحة:** ربما لا نص فيها، أو لغة النص خاطئة. حدّدها من قائمة القارئ.
+* **الحاسوب لا يجيب:** هل الخادم يعمل؟ وهل الهاتف على نفس الواي فاي؟
+
+كل إعداد للترجمة بجانبه زر **(؟)**، وفي التطبيق **دليل ترجمة** كامل.
 
 ### أسئلة شائعة
 
@@ -167,6 +339,7 @@ Copyright © 2015 Javier Tomás · © 2024 Mihon Open Source Project · © 2026 
 
 ### للعلم
 
+* الترجمة الآلية تخطئ، خصوصاً مع الخط الصغير أو المزخرف أو المرسوم باليد.
 * التطبيق بلا إعلانات ولا حساب ولا إحصاءات خاصة به. ومكتبة ML Kit من Google التي تقرأ الصفحات قد ترسل إلى Google بيانات
   استخدام وأداء.
 * عند استعمال محرّك عبر الإنترنت يُرسل نص الصفحة (ومع بعض محرّكات الذكاء صورتها) إلى تلك الخدمة وفق شروطها.

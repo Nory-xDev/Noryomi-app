@@ -13,10 +13,10 @@
 <meta property="og:title" content="Noryomi – Manga & Manhwa Reader with Translator for Android (APK)">
 <meta property="og:description" content="Free Android manga reader that translates Japanese manga, Korean manhwa and Chinese manhua into Arabic or English while you read.">
 <meta property="og:url" content="https://nory-xdev.github.io/Noryomi-app/">
-<meta property="og:image" content="https://nory-xdev.github.io/Noryomi-app/screenshots/translation.png">
+<meta property="og:image" content="https://nory-xdev.github.io/Noryomi-app/screenshots/compare.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Noryomi", "operatingSystem": "Android 8.0+", "applicationCategory": "EntertainmentApplication", "softwareVersion": "0.21.0", "description": "Free Android manga reader that translates Japanese manga, Korean manhwa and Chinese manhua into Arabic or English while you read.", "url": "https://nory-xdev.github.io/Noryomi-app/", "downloadUrl": "https://github.com/Nory-xDev/Noryomi-app/releases/latest/download/Noryomi-arm64-v8a.apk", "screenshot": "https://nory-xdev.github.io/Noryomi-app/screenshots/translation.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Noryomi", "operatingSystem": "Android 8.0+", "applicationCategory": "EntertainmentApplication", "softwareVersion": "0.22.0", "description": "Free Android manga reader that translates Japanese manga, Korean manhwa and Chinese manhua into Arabic or English while you read.", "url": "https://nory-xdev.github.io/Noryomi-app/", "downloadUrl": "https://github.com/Nory-xDev/Noryomi-app/releases/latest/download/Noryomi-arm64-v8a.apk", "screenshot": "https://nory-xdev.github.io/Noryomi-app/screenshots/after.jpg", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 </head>
 <body>
 <main>
@@ -25,16 +25,11 @@
 <p>A free Android app that translates Japanese manga, Korean manhwa, Chinese manhua and English comics into <b>Arabic or English</b> while you read. No ads, no account.</p>
 <p><a class="btn" href="https://github.com/Nory-xDev/Noryomi-app/releases/latest/download/Noryomi-arm64-v8a.apk">Download APK (most phones)</a></p>
 <p class="muted">About 80 MB, Android 8.0 or newer. Other files: <a href="https://github.com/Nory-xDev/Noryomi-app/releases/latest/download/Noryomi-armeabi-v7a.apk">32-bit</a> · <a href="https://github.com/Nory-xDev/Noryomi-app/releases/latest/download/Noryomi-universal.apk">universal</a> · <a href="https://github.com/Nory-xDev/Noryomi-app/releases/latest">checksums</a></p>
-<img src="screenshots/translation.png" width="1120" height="560" alt="A Japanese manga page translated to English and to Arabic by Noryomi">
-<p class="muted">A test page drawn for this demo: the Japanese original, then translated to English and to Arabic by the app.</p>
-<h2>What it does</h2>
-<ul>
-<li>Translates the bubbles as you read, or a whole downloaded chapter in advance.</li>
-<li>Engines: ML Kit (on the phone, offline after its models are downloaded), Google, AI services with your own key (Gemini, OpenRouter, Groq, Mistral, Cloudflare), a model on your own computer, or copy and paste.</li>
-<li>Move downloaded chapters to your computer and read them over Wi-Fi.</li>
-<li>Library with categories, tracking, backups and scheduled updates.</li>
-<li>Interface in English or Arabic.</li>
-</ul>
+<div class="shots">
+<figure><img src="screenshots/before.jpg" width="720" height="1636" alt="A manhwa page in English"><figcaption>Before</figcaption></figure>
+<figure><img src="screenshots/after.jpg" width="720" height="1636" alt="The same manhwa page translated to Arabic by Noryomi"><figcaption>After</figcaption></figure>
+</div>
+<p class="muted">The same page before and after. Here the original text is left faintly visible; by default it is hidden completely.</p>
 <h2>Install</h2>
 <ol>
 <li>Open this page on your phone and tap the download button.</li>
@@ -44,14 +39,68 @@
 </ol>
 <h2>Turn on translation</h2>
 <ol>
+<li>The app reads the bubble text, translates it and writes it over the same bubble. A translated page is saved.</li>
 <li>Go to Settings → Reader → Automatic translation settings and turn on Enable translation.</li>
-<li>Choose the language and the engine, then open a chapter.</li>
-<li>Machine translation makes mistakes, especially with stylised lettering.</li>
+<li>Choose the language and the engine, open a chapter, and use the 文A button to show or hide the translation.</li>
 </ol>
-<div class="shots">
-<img src="screenshots/translation-settings.png" width="432" height="960" loading="lazy" alt="Translation settings in Noryomi">
-<img src="screenshots/more.png" width="432" height="960" loading="lazy" alt="More screen in Noryomi">
-</div>
+<h2>Choose an engine</h2>
+<div class="scroll"><table>
+<tr><th>Engine</th><th>What you need</th><th>What you get</th></tr>
+<tr><td>ML Kit (on the phone)</td><td>Nothing; offline after its models are downloaded</td><td>Fast, but literal and weak</td></tr>
+<tr><td>Google</td><td>Internet, no setup</td><td>Good, but it does not follow the story or recognise names</td></tr>
+<tr><td>AI</td><td>A free key from Gemini, OpenRouter, Groq, Mistral or Cloudflare</td><td>The best: follows who is speaking and remembers names</td></tr>
+<tr><td>Your computer</td><td>LM Studio or Ollama on the same Wi-Fi, a graphics card of 8 GB or more</td><td>No daily limit</td></tr>
+<tr><td>Manual</td><td>The ChatGPT or Gemini app</td><td>AI quality with no key, by copy and paste</td></tr>
+</table></div>
+<p>Free keys have daily limits set by those companies. Add several keys and the app moves between them by itself.</p>
+<h2>Features and how to use them</h2>
+<h3>Find missing chapters</h3>
+<ul>
+<li>On a series page: ⋮ → Find missing chapters. Arabic sources are searched first, English ones if you agree.</li>
+<li>You see the list before anything is added. Added chapters are marked ⇄; English ones have a translate button.</li>
+</ul>
+<h3>Character names and genders</h3>
+<ul>
+<li>AI engines note names and genders and keep them consistent; correct them in Translation memory.</li>
+<li>Learn names from an already translated copy, and let earlier unread pages be corrected automatically.</li>
+<li>For English pages, an optional second text reader re-reads doubtful bubbles.</li>
+</ul>
+<h3>Get a free Gemini key</h3>
+<ul>
+<li>Open <a href="https://aistudio.google.com/apikey">Google AI Studio</a> and sign in with a Google account.</li>
+<li>Tap Create API key and copy it.</li>
+<li>In the app: AI keys → Add key → Google Gemini, paste and save. Do not share your key.</li>
+</ul>
+<h3>Translate before you read</h3>
+<ul>
+<li>Downloaded chapters can be translated automatically in the background.</li>
+<li>On a series page: ⋮ → Translate downloaded chapters, or long-press chapters and tap the translate button.</li>
+<li>The Translation queue shows what is waiting and why.</li>
+</ul>
+<h3>Names and fixes</h3>
+<ul>
+<li>Translation memory keeps character and place names for each series; correct one and later chapters use it.</li>
+<li>In the reader you can retranslate a page or chapter, switch engine or set the text language.</li>
+<li>Series descriptions can be translated too.</li>
+</ul>
+<h3>How it looks</h3>
+<ul>
+<li>Choose the translation font, its size, and how much of the original text stays visible.</li>
+</ul>
+<h3>Downloads and library</h3>
+<ul>
+<li>Several chapters at once from the same source (2 or 3 is usually safe).</li>
+<li>Download check finds missing, duplicate and broken downloads, with a trash for what you delete there.</li>
+<li>Move downloaded chapters to your computer and read them over Wi-Fi.</li>
+<li>Categories, tracking, backups and scheduled updates. Interface in English or Arabic.</li>
+</ul>
+<h2>Common problems</h2>
+<ul>
+<li>Waiting for a limit: your keys reached their daily limit. Add a key, turn on ML Kit as a fallback, or wait.</li>
+<li>Key rejected: it was copied incompletely or deleted. Add it again.</li>
+<li>No translation on a page: it may have no text, or the text language is wrong.</li>
+<li>Your computer does not answer: check that the server is running and the phone is on the same Wi-Fi.</li>
+</ul>
 <h2>Questions</h2>
 <h3>Can it translate manga to Arabic?</h3>
 <p>Yes. It reads Japanese, Korean, Chinese and English pages and draws the Arabic or English text over the bubbles.</p>
