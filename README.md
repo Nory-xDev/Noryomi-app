@@ -1,8 +1,9 @@
-# Noryomi
+# Noryomi — Manga, Manhwa & Webtoon Reader and Translator for Android
 
-**A manga, webtoon and comic reader for Android that translates the pages as you read.**
+**Noryomi is a free Android manga reader with a built-in translator.** It translates Japanese manga, Korean manhwa,
+Chinese manhua and English comics into **Arabic or English** while you read.
 
-Free. No ads, no account. [العربية بالأسفل ⬇](#العربية)
+Free. No ads, no account. [Website](https://nory-xdev.github.io/Noryomi-app/) · [Download APK](#download) · [العربية بالأسفل ⬇](#العربية)
 
 ☕ [Support the developer on Ko-fi](https://ko-fi.com/noryxdev) (optional, everything works without it)
 
@@ -71,6 +72,20 @@ Machine translation makes mistakes, especially with small, stylised or hand-draw
 * The app hosts no content and is not affiliated with any content provider. Sources are installed separately, as
   extensions. Please respect the authors and the laws of your country.
 
+## Questions
+
+**Can it translate manga to Arabic?** Yes. It reads Japanese, Korean, Chinese and English pages and draws the Arabic or
+English text over the bubbles.
+
+**Is it free?** Yes, with no ads and no account. Some AI engines need your own key, under that service's terms.
+
+**Does translation work offline?** With the ML Kit engine, after its models are downloaded, for chapters that are already
+on your phone.
+
+**Is there an iPhone version or a Google Play page?** No. Noryomi is an Android APK, for Android 8.0 or newer.
+
+**Does it include manga?** No. It comes with no sources and hosts no content.
+
 ## Problems
 
 Open an [issue](https://github.com/Nory-xDev/Noryomi-app/issues) with your phone model, your Android version and what
@@ -90,7 +105,10 @@ Copyright © 2015 Javier Tomás · © 2024 Mihon Open Source Project · © 2026 
 
 ## العربية
 
-**قارئ مانغا ومانهوا وقصص مصوّرة لأندرويد، يترجم الصفحات أثناء القراءة.**
+### Noryomi: قارئ ومترجم مانجا ومانهوا للأندرويد
+
+**تطبيق أندرويد لقراءة المانجا (المانغا) والمانهوا والويبتون، يترجمها إلى العربية أثناء القراءة** — من اليابانية والكورية
+والصينية والإنجليزية.
 
 مجاني، بلا إعلانات ولا حساب.
 
@@ -133,6 +151,19 @@ Copyright © 2015 Javier Tomás · © 2024 Mihon Open Source Project · © 2026 
 يشرح كل واحد.
 
 الترجمة الآلية تخطئ، خصوصاً مع الخط الصغير أو المزخرف أو المرسوم باليد.
+
+### أسئلة شائعة
+
+**هل يترجم المانجا إلى العربية؟** نعم، يقرأ الصفحات اليابانية والكورية والصينية والإنجليزية ويكتب الترجمة العربية فوق
+الفقاعات.
+
+**هل هو مجاني؟** نعم، بلا إعلانات ولا حساب. وبعض محرّكات الذكاء تحتاج مفتاحك أنت وفق شروط خدمتها.
+
+**هل تعمل الترجمة بلا إنترنت؟** بمحرّك ML Kit بعد تنزيل نماذجه، للفصول المنزَّلة على الهاتف.
+
+**هل له نسخة للآيفون أو صفحة على Google Play؟** لا، هو ملف APK لأندرويد 8.0 أو أحدث.
+
+**هل يحتوي على مانجا؟** لا، يأتي بلا أي مصدر ولا يستضيف أي محتوى.
 
 ### للعلم
 
